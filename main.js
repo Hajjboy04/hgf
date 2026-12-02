@@ -68,3 +68,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 });
+
+// date
+document.getElementById("year").textContent = new Date().getFullYear();
